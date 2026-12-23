@@ -1,2 +1,0 @@
-# Uddan
-Uddan event management
